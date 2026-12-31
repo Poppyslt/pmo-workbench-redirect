@@ -267,7 +267,7 @@ select,input[type=text],input[type=date]{font:inherit;font-size:11px;color:var(-
 </style>
 </head>
 <body>
-<div style="background:#2C2B3F;color:#EDEBF8;font:12px/1.6 -apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;padding:7px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><span>国际部 PMO 工作台 · 免登录只读快照（数据导出于 2026-12-31 23:19，每日同步更新）</span><a href="https://workbuddy.link/p/EmpzcG9hvifEFfwrLpyqWf" style="color:#FFD79A;text-decoration:none;font-weight:700">需要编辑？进入实时工作台 ↗</a></div>
+<div style="background:#2C2B3F;color:#EDEBF8;font:12px/1.6 -apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;padding:7px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><span>国际部 PMO 工作台 · 免登录只读快照（数据导出于 2026-12-31 23:23，每日同步更新）</span><a href="https://workbuddy.link/p/EmpzcG9hvifEFfwrLpyqWf" style="color:#FFD79A;text-decoration:none;font-weight:700">需要编辑？进入实时工作台 ↗</a></div>
 <div class="app">
 <aside class="side">
   <div class="logo">
@@ -1109,6 +1109,17 @@ function ownerRank(n){var i=OWNER_ORDER.indexOf(n);return i<0?99:i;}
     if(el)el.textContent=d.getFullYear()+'年'+(d.getMonth()+1)+'月'+d.getDate()+'日 '+wk[d.getDay()];
   })();
   loadAll();
+  setTimeout(function(){
+    fetch('https://sunlitong-lxj-todo-default-rtdb.firebaseio.com/todos.json?t='+Date.now(),{cache:'no-store'})
+      .then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json();})
+      .then(function(obj){
+        var map={};
+        Object.keys(obj||{}).forEach(function(k){var r=obj[k]||{};if(r['事项'])map[String(r['事项']).trim()]=String(r['状态']||'待执行');});
+        var n=0;
+        (STATE.strategy||[]).forEach(function(r){var s=map[String(r['事项']||'').trim()];if(s&&r['状态']!==s){r['状态']=s;n++;}});
+        if(n)render();
+      }).catch(function(e){console.warn('[pmo] lxj sync',e);});
+  },1500);
 })();
 </script>
 </body>
