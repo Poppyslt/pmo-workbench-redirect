@@ -264,10 +264,77 @@ select,input[type=text],input[type=date]{font:inherit;font-size:11px;color:var(-
 .sent-pill.gm{background:var(--blue-bg);color:var(--blue)}
 .sent-pill.xhs{background:var(--pink-bg);color:var(--pink)}
 @media(max-width:640px){.side{width:108px;flex:0 0 108px;padding:10px 5px 0}.logo-title{font-size:10px;letter-spacing:.06em}.navi{font-size:10px;padding:6px 5px;gap:4px}.subnav{margin-left:5px;padding-left:5px}.navi-sub{font-size:9.5px;padding:5px 4px;white-space:nowrap}.navi .ico{width:12px;height:12px;flex:0 0 12px}.content{padding:0 10px 30px}.banner{padding:14px}.search{width:150px}.r-kpi{grid-template-columns:1fr 1fr}.barrow .lb{width:106px;flex-basis:106px}.today-stats{grid-template-columns:1fr}}
+
+/* XS_CALENDAR_CSS_BEGIN */
+.xs-legend{display:flex;flex-wrap:wrap;gap:10px;font-size:10.5px;color:var(--muted);margin-bottom:10px;align-items:center}
+.xs-legend i{display:inline-block;width:10px;height:10px;border-radius:3px;vertical-align:-1px;margin-right:4px;border:1px solid #E3E8F0}
+.xs-scroll{overflow-x:auto;border-radius:10px;border:1px solid var(--line)}
+.xs-cal{min-width:900px}
+.xs-wd{display:grid;grid-template-columns:repeat(7,1fr);margin-bottom:4px}
+.xs-wd div{text-align:center;font-weight:700;font-size:11px;padding:7px 0;border-radius:7px;background:#5B9BF8;color:#fff}
+.xs-wd div.we{background:#9AA3B5}
+.xs-week{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-bottom:4px}
+.xs-cell{border:1px solid #E6E9F3;border-radius:8px;padding:7px 6px;min-height:104px;background:#fff;position:relative}
+.xs-cell.editable{cursor:pointer;transition:box-shadow .15s,outline .15s}
+.xs-cell.editable:hover{outline:2px solid var(--purple);outline-offset:-2px;box-shadow:0 4px 12px rgba(124,107,240,.12)}
+.xs-cell.out{background:#FAFAFC;color:#CBCAD9}
+.xs-cell.weekend{background:#F2F2F2}
+.xs-cell.fixed{background:#EBF4FF}
+.xs-cell.book{background:#E9F9F1;border-color:#C2E6D4}
+.xs-cell.sug{background:#FFF5E9;border-color:#F3DFC0}
+.xs-cell.sunfixed{background:#FDEBCF;border-color:#F3D5A8}
+.xs-cell .d{font-size:11px;font-weight:700;color:#2B4A6B;margin-bottom:5px;display:flex;justify-content:space-between}
+.xs-cell.out .d{color:#CBD5E1}
+.xs-cell.weekend .d{color:#94A3B8}
+.xs-cell.sunfixed .d{color:#9C6500}
+.xs-cell.book .d{color:#146C5C}
+.xs-cell.sug .d{color:#9C6500}
+.xs-ev{font-size:10px;line-height:1.4;padding:4px 6px;margin-bottom:4px;border-radius:5px;background:#fff;border-left:3px solid #0F766E;box-shadow:0 1px 2px rgba(0,0,0,.04);word-break:break-word}
+.xs-ev.fix{border-left-color:#5B9BF8;background:#F5F9FF}
+.xs-ev.book{border-left:none;background:#C9EDDC;padding:4px 7px}
+.xs-ev.sug{border-left:none;background:#FDEFCF;padding:4px 7px}
+.xs-ev .hd{white-space:nowrap;font-weight:600;color:#555470}
+.xs-notes{margin-top:10px;display:grid;gap:6px}
+.xs-note{background:#FFF9E8;border:1px solid #F0DFAE;border-left:3px solid #9C6500;border-radius:7px;padding:8px 11px;font-size:10.5px;color:#8A5F12}
+.xs-kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+.xs-kpi{background:#F8FAFF;border:1px solid var(--line);border-radius:9px;padding:9px 12px}
+.xs-kpi .num{font-size:20px;font-weight:800;color:#2B4A6B;line-height:1.2}
+.xs-kpi .lab{font-size:10px;color:#8C8BA6;margin-top:2px;word-break:break-word}
+.xs-mask{position:fixed;inset:0;background:rgba(15,23,42,.45);display:none;align-items:center;justify-content:center;z-index:999;padding:16px}
+.xs-mask.show{display:flex}
+.xs-modal{background:#fff;border-radius:14px;width:min(680px,100%);max-height:90vh;display:flex;flex-direction:column;box-shadow:0 20px 60px rgba(15,23,42,.25)}
+.xs-mh{display:flex;align-items:center;justify-content:space-between;padding:13px 18px;border-bottom:1px solid var(--line)}
+.xs-mh b{font-size:14px;color:#2B4A6B}
+.xs-mh .x{border:none;background:none;font-size:20px;color:#8C8BA6;cursor:pointer;line-height:1}
+.xs-mb{padding:14px 18px;overflow:auto}
+.xs-mf{padding:10px 18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:8px}
+.xs-sec{font-size:11px;font-weight:700;color:#2B4A6B;margin:4px 0 8px}
+.xs-item{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin-bottom:7px;background:#FAFBFD;display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.xs-item .meta{font-size:10.5px;color:#8C8BA6;margin-bottom:2px}
+.xs-item .ttl{font-size:12px;font-weight:600;color:var(--ink);word-break:break-word}
+.xs-item .acts{display:flex;gap:5px;flex-shrink:0}
+.xs-mini{border:1px solid var(--line);background:#fff;border-radius:6px;padding:3px 8px;font-size:10.5px;cursor:pointer;color:#5B9BF8}
+.xs-mini:hover{border-color:#5B9BF8;background:#F5F9FF}
+.xs-mini.danger{color:#B42318;border-color:#F3C6C0}
+.xs-mini.danger:hover{background:#FFF5F4}
+.xs-primary{background:#5B9BF8;color:#fff;border:1px solid #5B9BF8;border-radius:8px;padding:7px 14px;font-size:11.5px;cursor:pointer}
+.xs-primary:disabled{opacity:.5;cursor:not-allowed}
+.xs-btn{border:1px solid var(--line);background:#fff;color:#8C8BA6;border-radius:8px;padding:7px 12px;font-size:11.5px;cursor:pointer}
+.xs-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.xs-grid label{font-size:10.5px;color:#8C8BA6;display:flex;flex-direction:column;gap:3px}
+.xs-grid label.full{grid-column:1/-1}
+.xs-grid input,.xs-grid select,.xs-grid textarea{border:1px solid var(--line);border-radius:6px;padding:6px 8px;font-size:11.5px;color:var(--ink);font-family:inherit;background:#fff}
+.xs-grid textarea{min-height:48px;resize:vertical}
+.xs-check{display:flex;align-items:center;gap:6px;font-size:11px;color:#8C8BA6;margin-top:7px}
+.xs-msg{font-size:11px;margin-top:6px;min-height:15px;color:#8C8BA6}
+.xs-msg.err{color:#B42318}.xs-msg.ok{color:#146C5C}
+.xs-sync{font-size:10px;color:#3EBE92;font-weight:700}
+@media(max-width:640px){.xs-kpis{grid-template-columns:1fr}.xs-grid{grid-template-columns:1fr}}
+/* XS_CALENDAR_CSS_END */
 </style>
 </head>
 <body>
-<div style="background:#2C2B3F;color:#EDEBF8;font:12px/1.6 -apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;padding:7px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><span>孙礼彤 · 个人 PMO 工作台 · 免登录只读快照（数据导出于 2027-01-02 14:06，每日同步更新）</span><span style="display:flex;gap:14px;align-items:center"><a href="https://board.sunlitong.top/" style="color:#FFD79A;text-decoration:none;font-weight:700">完整工作台 ↗</a><a href="https://workbuddy.link/p/9wYjBb8qxlrgeZs3XHwOEA" style="color:#FFD79A;text-decoration:none;font-weight:700">需要编辑？进入实时工作台 ↗</a></span></div>
+<div style="background:#2C2B3F;color:#EDEBF8;font:12px/1.6 -apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;padding:7px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><span>孙礼彤 · 个人 PMO 工作台 · 免登录只读快照（数据导出于 2027-01-02 17:54，每日同步更新）</span><span style="display:flex;gap:14px;align-items:center"><a href="https://board.sunlitong.top/" style="color:#FFD79A;text-decoration:none;font-weight:700">完整工作台 ↗</a><a href="https://workbuddy.link/p/9wYjBb8qxlrgeZs3XHwOEA" style="color:#FFD79A;text-decoration:none;font-weight:700">需要编辑？进入实时工作台 ↗</a></span></div>
 <div class="app">
 <aside class="side">
   <div class="logo">
@@ -390,10 +457,58 @@ select,input[type=text],input[type=date]{font:inherit;font-size:11px;color:var(-
       </div>
     </section>
 
+<!-- XS_CALENDAR_HTML_BEGIN -->
+    <section class="row view" data-view="calendar" id="view-calendar-xuesong">
+      <div class="card c-white" id="xuesong-calendar">
+        <div class="ch"><span class="ct"><span class="ci" style="background:var(--blue-bg); color:var(--blue)">▦</span>雪总 · 2027年1月月历</span><span style="display:flex;align-items:center;gap:10px"><span class="xs-sync" id="xs-sync">正在同步…</span><a href="https://calendar.sunlitong.top/" target="_blank" rel="noopener" style="font-size:10.5px;color:var(--purple);font-weight:700">独立页打开 ↗</a></span></div>
+        <div class="xs-legend">
+          <span><i style="background:#EBF4FF"></i>固定会议</span>
+          <span><i style="background:#E9F9F1"></i>预约会议</span>
+          <span><i style="background:#FDEBCF"></i>周末会议</span>
+          <span><i style="background:#F2F2F2"></i>周末无会</span>
+          <span>【雪总＋赖老师】同一场会议，两位老师均参加</span>
+          <span style="margin-left:auto;color:#3EBE92">点击任意日期格即可编辑 · 与独立月历实时同步</span>
+        </div>
+        <div class="xs-scroll"><div class="xs-cal" id="xs-cal"></div></div>
+        <div class="xs-notes">
+          <div class="xs-note">备注：阮菁卿、罗晓研「马来/新加坡确址会」（45分钟，需雪总、赖老师参与）原预约日期为「待预约」，暂未排入月历，待日期确定后再安排。李小乐『新加坡全菜单定价』已确认 1/29 09:00–12:00（原排 15:30–18:30，后调整为上午；原表 1月30日年份存疑仅作备注）。</div>
+          <div class="xs-note">备注：1月18日（周一）13:00–17:00 朱鲁阳「支援管理团队人员面试（店长及管理组）」按预约会议计入，时长待人数确定，朱鲁阳沟通「要确定下人选人数才能定，暂时先预定半天吧」，暂按半天 4 小时排入，待人选人数确定后再定最终时长。</div>
+        </div>
+        <div class="xs-kpis">
+          <div class="xs-kpi"><div class="num" id="xs-kpi-total">--</div><div class="lab" id="xs-kpi-total-lab">会议总场次</div></div>
+          <div class="xs-kpi"><div class="num" id="xs-kpi-days">--</div><div class="lab" id="xs-kpi-days-lab">会议日</div></div>
+        </div>
+      </div>
+    </section>
+<!-- XS_CALENDAR_HTML_END -->    </div>
+</div>
+</div>
+<!-- XS_CALENDAR_MODAL_BEGIN --><div class="xs-mask" id="xs-mask">
+  <div class="xs-modal">
+    <div class="xs-mh"><b id="xs-mtitle">编辑日程</b><button class="x" id="xs-xBtn" type="button">×</button></div>
+    <div class="xs-mb">
+      <div id="xs-items"></div>
+      <div class="xs-sec" style="margin-top:12px">新增 / 修改会议</div>
+      <div class="xs-grid">
+        <label>时间（如 14:00–16:30，或「时段待定」，或留空）<input id="xs-fTime" type="text" placeholder="14:00–16:30"></label>
+        <label>预约人（固定会议可留空）<input id="xs-fWho" type="text" placeholder="如：朱鲁阳"></label>
+        <label class="full">会议主题<input id="xs-fName" type="text" placeholder="请输入会议主题"></label>
+        <label>会议类型<select id="xs-fCat"><option value="book">预约会议（绿色）</option><option value="fix">固定会议（浅蓝）</option></select></label>
+        <label>备注（可选）<textarea id="xs-fNote" placeholder="补充说明"></textarea></label>
+      </div>
+      <label class="xs-check"><input id="xs-fDual" type="checkbox">【雪总＋赖老师】双老师同会</label>
+      <div class="xs-msg" id="xs-fmsg"></div>
     </div>
+    <div class="xs-mf">
+      <button class="xs-btn" id="xs-cancelBtn" type="button">关闭</button>
+      <div style="display:flex;gap:8px">
+        <button class="xs-mini danger" id="xs-delBtn" type="button" style="display:none;padding:7px 14px;font-size:11.5px">删除当前编辑</button>
+        <button class="xs-primary" id="xs-saveBtn" type="button">新增会议</button>
+      </div>
+    </div>
+  </div>
 </div>
-</div>
-<div class="toast" id="toast"></div>
+<!-- XS_CALENDAR_MODAL_END --><div class="toast" id="toast"></div>
 
 <script>
 (function(){
@@ -411,7 +526,7 @@ var TODO_GROUP=true;
 var OWNER_ORDER=['王顺成','王欢','李小乐','方皓','吴多霞','殷一行','朱鲁阳','张霞','李梦','杨维良','孙礼彤','赖老师','李清清'];
 function ownerPrimary(v){var x=String(v||'').trim();if(!x)return '待明确';return x.split(/[、/,/／\s]+/)[0].replace(/牵头$/,'');}
 function ownerRank(n){var i=OWNER_ORDER.indexOf(n);return i<0?99:i;}
-  var VIEW_SUB={overview:'用 PMO 视角管理雪总事项、七大板块项目进度与会议闭环',xue:'雪总重要事项 · 每日读取与董雪的单聊记录更新',mytodos:'孙礼彤个人待办 · 仅在主工作台可见，不进入全员 To Do 看板',projects:'七大板块项目管理 · 进度、灯态与验收闭环',calendar:'今日日程与关键节点日历',groups:'各置顶群本月需解决事项 · 每日提取更新',sentiment:'客户差评舆情窗口 · 每日读取马来营运部成员更新的各平台顾客差评',strategy:'策略发布会 · 会议 To Do List（12.29 国际部目标发布会 AI 听记）',boardgoals:'各板块目标看板 · 营运目标看板与各板块已提交发布材料',review:'经营复盘会待办事项与整改跟踪',health:'项目健康度复盘 · 绿灯占比与红灯预警',rhythm:'国际事业部月度会议经营节奏 · 2027 年 1 月起执行'};
+  var VIEW_SUB={overview:'用 PMO 视角管理雪总事项、七大板块项目进度与会议闭环',xue:'雪总重要事项 · 每日读取与董雪的单聊记录更新',mytodos:'孙礼彤个人待办 · 仅在主工作台可见，不进入全员 To Do 看板',projects:'七大板块项目管理 · 进度、灯态与验收闭环',calendar:'今日日程、关键节点与雪总 2027年1月月历（实时同步）',groups:'各置顶群本月需解决事项 · 每日提取更新',sentiment:'客户差评舆情窗口 · 每日读取马来营运部成员更新的各平台顾客差评',strategy:'策略发布会 · 会议 To Do List（12.29 国际部目标发布会 AI 听记）',boardgoals:'各板块目标看板 · 营运目标看板与各板块已提交发布材料',review:'经营复盘会待办事项与整改跟踪',health:'项目健康度复盘 · 绿灯占比与红灯预警',rhythm:'国际事业部月度会议经营节奏 · 2027 年 1 月起执行'};
   var BOARDS=['1 马来西亚营运一店','1 马来西亚营运二店','2 新加坡及加盟','3 门店发展','4 品牌增长','5 产品与供应链','6 人才与组织','8 食品安全与质量'];
   var BOARD_OWNER={'1 马来西亚营运一店':'王顺成','1 马来西亚营运二店':'王欢','2 新加坡及加盟':'朱鲁阳','3 门店发展':'李梦','4 品牌增长':'殷一行','5 产品与供应链':'李小乐','6 人才与组织':'吴多霞','8 食品安全与质量':'方皓'};
   var __SNAPSHOT__={"xue":[{"事项":"统计各置顶群近期需要解决的事项","原文依据":"你把群里近期需要解决的事项统计一下","截止日期":"2026-12-29","更新时间":"2026-12-28","来源时间":"2026-12-28 15:22","灯态":"黄灯","状态":"已完成","类别":"要求","负责人":"孙礼彤","record_id":"ZwSktjO9FQt3QifXqA3IZa","recordId":"ZwSktjO9FQt3QifXqA3IZa","_id":"ZwSktjO9FQt3QifXqA3IZa","id":"ZwSktjO9FQt3QifXqA3IZa"},{"事项":"会议资料提前发给雪总预改，改完可不用参会","原文依据":"其他写的好也让他们提前发 我可以现在看了 现在该改；让大家尽快发我 这样他们可以改完就不用参会了","截止日期":"2026-12-29","更新时间":"2026-12-28","来源时间":"2026-12-28 15:34 / 16:12","灯态":"黄灯","状态":"已完成","类别":"要求","负责人":"各板块负责人 / 孙礼彤","record_id":"hmipfGDT3HfnqL6Sw3ltB3","recordId":"hmipfGDT3HfnqL6Sw3ltB3","_id":"hmipfGDT3HfnqL6Sw3ltB3","id":"hmipfGDT3HfnqL6Sw3ltB3"},{"事项":"多多带训部分需与小乐同步；多多、一行、小乐三方内容改进","原文依据":"OK 那现在需要改进的是多多、一行、和小乐这边；多多需要调整的就是带训这部分和小乐同步","截止日期":"2026-12-29","更新时间":"2026-12-28","来源时间":"2026-12-28 17:52–17:53","灯态":"黄灯","状态":"已完成","类别":"决策","负责人":"吴多霞 / 殷一行 / 李小乐","record_id":"uCepssIdWfMlSJyd4Aat3I","recordId":"uCepssIdWfMlSJyd4Aat3I","_id":"uCepssIdWfMlSJyd4Aat3I","id":"uCepssIdWfMlSJyd4Aat3I"},{"事项":"7:00 会议不用开","原文依据":"7:00会议不用开","截止日期":"2026-12-28","更新时间":"2026-12-28","来源时间":"2026-12-28 17:53","灯态":"绿灯","状态":"已完成","类别":"决策","负责人":"孙礼彤","record_id":"ci2I3iAisMZ9PxOJRkAe4Q","recordId":"ci2I3iAisMZ9PxOJRkAe4Q","_id":"ci2I3iAisMZ9PxOJRkAe4Q","id":"ci2I3iAisMZ9PxOJRkAe4Q"},{"事项":"营运目标看板与王顺成一页纸统一口径；如已与赖老师对过则不再更改","原文依据":"这个用AI和顺成的生成同一个一页纸；营运目标如果已经和赖老师对过我就不再更改了","截止日期":"2026-12-29","更新时间":"2026-12-28","来源时间":"2026-12-28 15:54–15:55","灯态":"黄灯","状态":"已完成","类别":"决策","负责人":"孙礼彤 / 王顺成","record_id":"B2SbnNf0a0QBdaLlIhaIEF","recordId":"B2SbnNf0a0QBdaLlIhaIEF","_id":"B2SbnNf0a0QBdaLlIhaIEF","id":"B2SbnNf0a0QBdaLlIhaIEF"},{"事项":"用 AI 生成人员发展看板","原文依据":"也Ai成为一个人员发展看板","截止日期":"2026-12-31","更新时间":"2026-12-28","来源时间":"2026-12-28 16:08","灯态":"黄灯","状态":"已完成","类别":"要求","负责人":"孙礼彤 / 吴多霞","record_id":"vI2X2qL4KBMi8ws9aHugPv","recordId":"vI2X2qL4KBMi8ws9aHugPv","_id":"vI2X2qL4KBMi8ws9aHugPv","id":"vI2X2qL4KBMi8ws9aHugPv"},{"事项":"IOI 店宠物猫进店按舆论红线单独写入","原文依据":"哪家店宠物进店？…宠物进店让他用舆论红线单独写","截止日期":"2026-12-29","更新时间":"2026-12-28","来源时间":"2026-12-28 15:29–15:31","灯态":"红灯","状态":"已完成","类别":"要求","负责人":"王顺成 / 殷一行","record_id":"IZ2cS6vorbFWAwdVALqGo9","recordId":"IZ2cS6vorbFWAwdVALqGo9","_id":"IZ2cS6vorbFWAwdVALqGo9","id":"IZ2cS6vorbFWAwdVALqGo9"},{"事项":"把已收到的会议资料发给雪总（一行、王欢等）","原文依据":"把已经给你的会议资料发给我；你刚说一行已经给你了","截止日期":"2026-12-28","更新时间":"2026-12-28","来源时间":"2026-12-28 15:21–15:22","灯态":"黄灯","状态":"已完成","类别":"要求","负责人":"孙礼彤","record_id":"GUSRuk6EvTIG2KRnfEITgT","recordId":"GUSRuk6EvTIG2KRnfEITgT","_id":"GUSRuk6EvTIG2KRnfEITgT","id":"GUSRuk6EvTIG2KRnfEITgT"},{"事项":"1 月 10 日组织品牌与市场营销分享（赵婷授课）","原文依据":"1月我想组织一次品牌分享；赵婷1月10号想让你给国际部品牌伙伴们分享一下品牌和市场营销的课程","截止日期":"2027-01-10","更新时间":"2026-12-28","来源时间":"2026-12-26 14:25 / 12-28 16:21","灯态":"黄灯","状态":"待执行","类别":"待办","负责人":"孙礼彤 / 殷一行","record_id":"kEbOmVWddRBAu01ZsJbHxq","recordId":"kEbOmVWddRBAu01ZsJbHxq","_id":"kEbOmVWddRBAu01ZsJbHxq","id":"kEbOmVWddRBAu01ZsJbHxq"},{"事项":"MSM 集团体系课程正式学习，主题报子超安排带训","原文依据":"MSM集团体系课程安排正式听一下 简单学习不行的；你这个都跟子超对接 把学习主题给他","截止日期":"2027-01-10","更新时间":"2026-12-28","来源时间":"2026-12-26 14:42","灯态":"黄灯","状态":"待执行","类别":"要求","负责人":"孙礼彤 / 子超","record_id":"xmZnjOMgGPJhOlOwktfjOV","recordId":"xmZnjOMgGPJhOlOwktfjOV","_id":"xmZnjOMgGPJhOlOwktfjOV","id":"xmZnjOMgGPJhOlOwktfjOV"},{"事项":"下月搭建项目管理 AI 平台与全员月历系统；全员交重点工作与月历，项目经理交项目计划并建会议制度，月中增设项目工作追踪会","原文依据":"每个人都交重点工作和月历 项目经理交项目计划、项目工作重点，项目需要建立起自己的会议制度；这个从下个月再开始实施；我们下个月把项目管理的ai平台搭建一下，还有大家的月历系统","截止日期":"2027-01-31","更新时间":"2026-12-28","来源时间":"2026-12-27 16:50–17:13","灯态":"黄灯","状态":"待执行","类别":"决策","负责人":"孙礼彤 / PMO","record_id":"XSniu6exEGwS0QtRMF6sE8","recordId":"XSniu6exEGwS0QtRMF6sE8","_id":"XSniu6exEGwS0QtRMF6sE8","id":"XSniu6exEGwS0QtRMF6sE8"},{"事项":"国际部重点一页纸补充流程：雪总重点工作发布、赖老师重点工作与月历；团队板块改为人员发展数量/质量、店长及训练教练能力训练","原文依据":"流程环节漏了我的重点工作发布。可以在增加一个赖老师重点工作。和我们的月历；在这里团队涉及到人员的可以删除；团队板块我刚思考了一下：人员发展数量、人员发展质量，店长及训练教练能力训练","截止日期":"2026-12-29","更新时间":"2026-12-28","来源时间":"2026-12-27 15:12–15:13","灯态":"黄灯","状态":"进行中","类别":"决策","负责人":"孙礼彤","record_id":"LmuXkGnKxLN7Jy3xVtBfMF","recordId":"LmuXkGnKxLN7Jy3xVtBfMF","_id":"LmuXkGnKxLN7Jy3xVtBfMF","id":"LmuXkGnKxLN7Jy3xVtBfMF"},{"事项":"约赖老师确认二店开业复盘会议时间（拟 29 日）","原文依据":"要约一下赖老师看看什么时候做二店开业复盘会议？是不是29？","截止日期":"2026-12-29","更新时间":"2026-12-28","来源时间":"2026-12-24 15:11","灯态":"黄灯","状态":"进行中","类别":"待办","负责人":"孙礼彤","record_id":"SDGZ5JTyjF0MkghzjVvHio","recordId":"SDGZ5JTyjF0MkghzjVvHio","_id":"SDGZ5JTyjF0MkghzjVvHio","id":"SDGZ5JTyjF0MkghzjVvHio"},{"事项":"年度总结与年会资料 12 月 30 日前提交，1 月 9 日总部召开年度总结暨 2027 目标发布会","原文依据":"大家年度总结的内容年底要给你吧，年会用的；请于12月30日前提交相关资料","截止日期":"2026-12-30","更新时间":"2026-12-28","来源时间":"2026-12-22 22:48 / 12-25 18:17","灯态":"黄灯","状态":"待执行","类别":"待办","负责人":"各板块负责人 / 孙礼彤","record_id":"6ZIU28fEI5nZSWhwGDZF4C","recordId":"6ZIU28fEI5nZSWhwGDZF4C","_id":"6ZIU28fEI5nZSWhwGDZF4C","id":"6ZIU28fEI5nZSWhwGDZF4C"},{"事项":"确认 1 月统一营销与产品活动规划","原文依据":"下个月他们有统一要做的营销和产品活动吗","截止日期":"2026-12-29","更新时间":"2026-12-28","来源时间":"2026-12-28 15:23","灯态":"黄灯","状态":"已完成","类别":"关注","负责人":"殷一行 / 李小乐","record_id":"lDVUkvk3AuEbhLXjqc4azX","recordId":"lDVUkvk3AuEbhLXjqc4azX","_id":"lDVUkvk3AuEbhLXjqc4azX","id":"lDVUkvk3AuEbhLXjqc4azX"},{"事项":"跟进现炸咕咾肉优化与菠萝咕咾肉专项教学活动（1 月）","原文依据":"咕咾肉工厂版已调试结束，有改善但还是不符合现炸的标准，1月小乐哥会优化现炸版本；国内外菠萝咕老肉的专项教学活动目前还没有开展哈 → 雪总：培训","截止日期":"2027-01-31","更新时间":"2026-12-28","来源时间":"2026-12-28 17:03 / 17:08","灯态":"黄灯","状态":"进行中","类别":"关注","负责人":"李小乐","record_id":"4wmjT90XXeFt8VHW6NUtBW","recordId":"4wmjT90XXeFt8VHW6NUtBW","_id":"4wmjT90XXeFt8VHW6NUtBW","id":"4wmjT90XXeFt8VHW6NUtBW"},{"事项":"问赖老师 12 月 29 日发布会上是否发布下月需全员完成的工作","原文依据":"你问问赖老师今天会议上下月有没有需要大家完成的工作？","截止日期":"2026-12-29","更新时间":"2026-12-29","来源时间":"2026-12-29 11:13","灯态":"黄灯","状态":"进行中","类别":"要求","负责人":"孙礼彤","record_id":"EjTbfaGd0eoyomZeVod8zh","recordId":"EjTbfaGd0eoyomZeVod8zh","_id":"EjTbfaGd0eoyomZeVod8zh","id":"EjTbfaGd0eoyomZeVod8zh"},{"事项":"年度复盘会只发布大目标，个人目标不上台发布、收上来存档","原文依据":"复盘会年度目标 个人目标可以不用上去说；把大目标定好就可以了","截止日期":"2026-12-30","更新时间":"2026-12-29","来源时间":"2026-12-29 11:34–11:35","灯态":"黄灯","状态":"待执行","类别":"决策","负责人":"孙礼彤 / 各板块负责人","record_id":"RVpvVCV3kPd5HTZQY6b0jl","recordId":"RVpvVCV3kPd5HTZQY6b0jl","_id":"RVpvVCV3kPd5HTZQY6b0jl","id":"RVpvVCV3kPd5HTZQY6b0jl"},{"事项":"各板块年度复盘内容 12 月 30 日前完成后先发雪总，12 月 31 日集中审核（已约 10:00–12:00）","原文依据":"1月什么时候我们需要提前过一遍所有人的内容…时间来不及；大家复盘工作什么时候能做完；做完先发给我；可以31号过这个内容吗","截止日期":"2026-12-31","更新时间":"2026-12-29","来源时间":"2026-12-29 11:35–11:41","灯态":"黄灯","状态":"进行中","类别":"要求","负责人":"孙礼彤 / 各板块负责人","record_id":"w6jLJaPkVjVJaZ4UswQBS5","recordId":"w6jLJaPkVjVJaZ4UswQBS5","_id":"w6jLJaPkVjVJaZ4UswQBS5","id":"w6jLJaPkVjVJaZ4UswQBS5"},{"事项":"审阅《国际事业部2027年1月营运协同工作备忘录》并反馈是否有问题","原文依据":"董雪：[文件] 国际事业部2027年1月营运协同工作备忘录.docx；看一下是否有问题","截止日期":"2026-12-30","更新时间":"2026-12-30","来源时间":"2026-12-29 14:05–14:06","灯态":"黄灯","状态":"待执行","类别":"待办","负责人":"孙礼彤","record_id":"LUdqSlEJwdKZhVkq81IoaJ","recordId":"LUdqSlEJwdKZhVkq81IoaJ","_id":"LUdqSlEJwdKZhVkq81IoaJ","id":"LUdqSlEJwdKZhVkq81IoaJ"},{"事项":"国际部文档及 AI 看板统一加双语（中文+英文）","原文依据":"董雪：我们文档是不是都加上双语（孙礼彤：大家让Ai做看板的时候加一个英语需求即可）","截止日期":"持续执行","更新时间":"2026-12-30","来源时间":"2026-12-29 16:10","灯态":"绿灯","状态":"待执行","类别":"要求","负责人":"孙礼彤 / 各板块负责人","record_id":"5ZPFXrGJBFjCV8QHboQavu","recordId":"5ZPFXrGJBFjCV8QHboQavu","_id":"5ZPFXrGJBFjCV8QHboQavu","id":"5ZPFXrGJBFjCV8QHboQavu"},{"事项":"推动方皓、赖老师等未开通伙伴开通公司 WorkBuddy 账户","原文依据":"董雪：他是不是没有开通公司账户…让他们开一下吧 这次赖老师来","截止日期":"2026-12-31","更新时间":"2026-12-30","来源时间":"2026-12-29 21:41–21:44","灯态":"黄灯","状态":"进行中","类别":"要求","负责人":"孙礼彤","record_id":"YXWQgZLvNYTDnU6HnarzMP","recordId":"YXWQgZLvNYTDnU6HnarzMP","_id":"YXWQgZLvNYTDnU6HnarzMP","id":"YXWQgZLvNYTDnU6HnarzMP"},{"事项":"12 月 29 日会议内容材料发给全员，特别是赖老师","原文依据":"董雪：可以 同时这次会议的内容材料要给到大家 特别是赖老师","截止日期":"2026-12-30","更新时间":"2026-12-30","来源时间":"2026-12-29 21:52","灯态":"黄灯","状态":"进行中","类别":"要求","负责人":"孙礼彤","record_id":"DuCDCgl4NMMLsQStawJKXt","recordId":"DuCDCgl4NMMLsQStawJKXt","_id":"DuCDCgl4NMMLsQStawJKXt","id":"DuCDCgl4NMMLsQStawJKXt"},{"事项":"每周四 16:00 后不排工作（雪总固定安排）","原文依据":"董雪：每个周四下午4:00我都有事 下午4:00后不排工作","截止日期":"持续执行","更新时间":"2026-12-31","来源时间":"2026-12-30 09:52:45","灯态":"绿灯","状态":"已完成","类别":"要求","负责人":"孙礼彤","record_id":"AemLjvrGEZFy26FV39B1Gy","recordId":"AemLjvrGEZFy26FV39B1Gy","_id":"AemLjvrGEZFy26FV39B1Gy","id":"AemLjvrGEZFy26FV39B1Gy"},{"事项":"董雪分享《项目进度表(示例)》，供 PMO 项目进度管理参考","原文依据":"董雪：项目进度表(示例)｜创建者：董雪｜[钉钉文档链接]","截止日期":"持续执行","更新时间":"2026-12-31","来源时间":"2026-12-31 14:30:39","灯态":"绿灯","状态":"待执行","类别":"关注","负责人":"孙礼彤","record_id":"z57WC16hOyJXbfcstFWXTJ","recordId":"z57WC16hOyJXbfcstFWXTJ","_id":"z57WC16hOyJXbfcstFWXTJ","id":"z57WC16hOyJXbfcstFWXTJ"},{"事项":"各板块领导修改建议已整理拆解并发雪总过目，雪总确认可以后同步各板块负责人","原文依据":"孙礼彤：雪总好，昨天会上您给各板块的修改建议，我结合听记按板块做了整理拆解（组织人才、产品与供应链、品牌市场三块）。我先发您过目，确认后再同步各板块负责人，可以吗？ 董雪：可以","截止日期":"2027-01-05","更新时间":"2027-01-02","来源时间":"2027-01-01 18:02:09","灯态":"绿灯","状态":"进行中","类别":"决策","负责人":"孙礼彤","record_id":"aTQruDxBvCI42kK5AVYThK","recordId":"aTQruDxBvCI42kK5AVYThK","_id":"aTQruDxBvCI42kK5AVYThK","id":"aTQruDxBvCI42kK5AVYThK"}],"projects":[{"下一步动作":"1 月 31 日前完成门店改造与漏水/地面整改，业绩数据交财务 BP 确认","当前进展":"12.27 预估 25,633 / 实际 26,470；1 月 31 日门店改造完成，2 月 1 日上新现烫时蔬","截止日期":"2026-12-31","更新时间":"2026-12-28","板块":"1 马来西亚营运一店","灯态":"黄灯","负责人":"王顺成","项目名称":"首店经营提升（IOI 店）","风险与卡点":"一店漏水、服务区地面凹凸未闭环；宠物进店舆论红线待独立成文","record_id":"TxH7cf5PzqxbA39FsCSQdG","recordId":"TxH7cf5PzqxbA39FsCSQdG","_id":"TxH7cf5PzqxbA39FsCSQdG","id":"TxH7cf5PzqxbA39FsCSQdG"},{"下一步动作":"完成产品差评根因排查与鸡汤保温整改，准备二店开业复盘","当前进展":"12.17 开业，12.18 流水 18,200 / 实收 17,000；开业第三天日均爬坡中","截止日期":"2026-12-31","更新时间":"2026-12-28","板块":"1 马来西亚营运二店","灯态":"黄灯","负责人":"王欢","项目名称":"二店低成本复制与开业（PBJ）","风险与卡点":"产品差评根因未闭环；鸡汤陈列保温不足；可比开店投资下降与第三月模型待验收","record_id":"hnZDjbjizN9leuZ1JpKykx","recordId":"hnZDjbjizN9leuZ1JpKykx","_id":"hnZDjbjizN9leuZ1JpKykx","id":"hnZDjbjizN9leuZ1JpKykx"},{"下一步动作":"12.30 与珍宝团队沟通厨房平面，推进选址测算与加盟商合作文件双语化","当前进展":"12.27 已向珍宝团队发送厨房平面图纸，用于 12.30 双方沟通；12.17 发布开业营销与筹备分工","截止日期":"2026-12-31","更新时间":"2026-12-28","板块":"2 新加坡及加盟","灯态":"黄灯","负责人":"朱鲁阳","项目名称":"新加坡首店筹备及八项前置验收","风险与卡点":"选址网规/成本模型、供应链、加盟商带训、SGD6,000/日模型待验证；合同签订前不得外发设计图","record_id":"IMF9eu9Fl7Mx0py1NKr3Ru","recordId":"IMF9eu9Fl7Mx0py1NKr3Ru","_id":"IMF9eu9Fl7Mx0py1NKr3Ru","id":"IMF9eu9Fl7Mx0py1NKr3Ru"},{"下一步动作":"12.30 双方团队沟通；合同中法务 BP 确认后方可进入下一阶段","当前进展":"已完成筹备启动会与首版平面图纸交付","截止日期":"2026-12-30","更新时间":"2026-12-28","板块":"2 新加坡及加盟","灯态":"黄灯","负责人":"朱鲁阳","项目名称":"珍宝（Jumbo）合作与 Aisa Square 项目","风险与卡点":"租赁合同尚未签订，设计图纸对外提供存在合规风险","record_id":"grnUZjWYoiLWaAF2w1Bmg4","recordId":"grnUZjWYoiLWaAF2w1Bmg4","_id":"grnUZjWYoiLWaAF2w1Bmg4","id":"grnUZjWYoiLWaAF2w1Bmg4"},{"下一步动作":"一店改造按期交付，形成设计与施工复盘清单","当前进展":"一店 1 月 31 日门店改造排期已定；二店开业后进入复制标准沉淀","截止日期":"2027-01-31","更新时间":"2026-12-28","板块":"3 门店发展","灯态":"黄灯","负责人":"王欢 / 王健","项目名称":"门店改造与跨店复制标准","风险与卡点":"二店电路功率/插座容量设计未留余量，需复盘以防复发","record_id":"vG7IqgY2h7GFN21oEC7f0H","recordId":"vG7IqgY2h7GFN21oEC7f0H","_id":"vG7IqgY2h7GFN21oEC7f0H","id":"vG7IqgY2h7GFN21oEC7f0H"},{"下一步动作":"方皓完成喷雾柜检测；一店漏水根治并留验收证据","当前进展":"二店跑马灯 12.21 已恢复；展鸡台喷雾柜完成初步管路改造","截止日期":"2026-12-31","更新时间":"2026-12-28","板块":"3 门店发展","灯态":"黄灯","负责人":"王健 / 钱涛","项目名称":"开店工程与设备验收标准化","风险与卡点":"喷雾柜食安检测待方皓确认；一店漏水反复；插座容量问题","record_id":"xWqZ1dE21sdV5NmwaAeVle","recordId":"xWqZ1dE21sdV5NmwaAeVle","_id":"xWqZ1dE21sdV5NmwaAeVle","id":"xWqZ1dE21sdV5NmwaAeVle"},{"下一步动作":"确认 1 月营销节奏，补齐宠物进店舆论红线专项说明","当前进展":"二店开业社媒与朋友圈文案已输出；1 月 10 日品牌分享待落地","截止日期":"2026-12-31","更新时间":"2026-12-28","板块":"4 品牌增长","灯态":"黄灯","负责人":"殷一行","项目名称":"品牌力建设与会员复购","风险与卡点":"1 月无统一营销活动；市场整鸡售卖延期；IOI 店宠物进店舆情红线","record_id":"eGErmD5kb0tD1kDUMuqPk7","recordId":"eGErmD5kb0tD1kDUMuqPk7","_id":"eGErmD5kb0tD1kDUMuqPk7","id":"eGErmD5kb0tD1kDUMuqPk7"},{"下一步动作":"确认食品级耐热防油内袋与密封方案，完成报价与食安审批","当前进展":"包材寻源中，已评估淘宝款与马来本地 Leem Yen 方案","截止日期":"2027-01-15","更新时间":"2026-12-28","板块":"4 品牌增长","灯态":"黄灯","负责人":"殷一行 / 张霞","项目名称":"整鸡售卖与外带包装方案","风险与卡点":"瓦楞纸非食品级、承重 1.7kg 待样测试；版权风险；食安标准待方皓确认","record_id":"tAscN7CDHTVyjBbprtP9ur","recordId":"tAscN7CDHTVyjBbprtP9ur","_id":"tAscN7CDHTVyjBbprtP9ur","id":"tAscN7CDHTVyjBbprtP9ur"},{"下一步动作":"1 月 15–17 在二店执行新品带训与产品改善测试并形成决策","当前进展":"1 月 31 日一店改造完成，2 月 1 日上新现烫时蔬 / 现炸大鸡排 / 清炒西兰花；1.15–17 带训","截止日期":"2027-01-17","更新时间":"2026-12-28","板块":"5 产品与供应链","灯态":"黄灯","负责人":"李小乐","项目名称":"产品上新与品质改善","风险与卡点":"金汤酸菜鱼停卖与复卖未闭环；现炸咕咾肉、现炸三杯鸡测试未闭环；二店产品差评","record_id":"40ruzhnNrF2fwCg0eJj0YR","recordId":"40ruzhnNrF2fwCg0eJj0YR","_id":"40ruzhnNrF2fwCg0eJj0YR","id":"40ruzhnNrF2fwCg0eJj0YR"},{"下一步动作":"完成肉类备选供应商寻源与报货指引提交，建立成本月析","当前进展":"报货指引计划 1 月 15 日提交；双语标准卡与抽检表持续补齐","截止日期":"2027-01-15","更新时间":"2026-12-28","板块":"5 产品与供应链","灯态":"黄灯","负责人":"李小乐","项目名称":"供应链保障与双语产品标准体系","风险与卡点":"肉类供应商仅怡海一家，须扩至 3 家含替代备选；采购成本月度分析待财务 BP 确认","record_id":"DblHl1R4iGQ5B7XBhA1Hsu","recordId":"DblHl1R4iGQ5B7XBhA1Hsu","_id":"DblHl1R4iGQ5B7XBhA1Hsu","id":"DblHl1R4iGQ5B7XBhA1Hsu"},{"下一步动作":"与李小乐对齐 1 月带训计划，输出人员发展看板","当前进展":"目标：9 名认证管理组、3 名店老板候选、一线双岗认证率 ≥90%、关键岗位 100% 双人储备","截止日期":"2026-12-31","更新时间":"2026-12-28","板块":"6 人才与组织","灯态":"黄灯","负责人":"吴多霞","项目名称":"人才本地化及营运体系升级","风险与卡点":"带训部分需与李小乐同步（雪总 12.28 指示）；人员发展看板待 AI 生成","record_id":"yFppTmc3hp6NzwhYC7y5rR","recordId":"yFppTmc3hp6NzwhYC7y5rR","_id":"yFppTmc3hp6NzwhYC7y5rR","id":"yFppTmc3hp6NzwhYC7y5rR"},{"下一步动作":"1 月 15 日召开首次项目工作追踪会，完成月历锁时间","当前进展":"赖老师 1 月月历网页已上线；1 月起全员交重点工作与月历、项目经理交项目计划","截止日期":"2027-01-31","更新时间":"2026-12-28","板块":"6 人才与组织","灯态":"绿灯","负责人":"孙礼彤 / 吴多霞","项目名称":"月度会议节奏与月历机制升级","风险与卡点":"项目工作追踪会（月中）与项目 AI 管理平台待 1 月落地","record_id":"lpc74DEQy8rJB8s8zQ5DS3","recordId":"lpc74DEQy8rJB8s8zQ5DS3","_id":"lpc74DEQy8rJB8s8zQ5DS3","id":"lpc74DEQy8rJB8s8zQ5DS3"},{"下一步动作":"完成喷雾柜检测与后门防虫改造，形成 Halal 差距评估与申报计划","当前进展":"12.9 Halal 启动会已召开；整鸡外带包材食安标准评估中","截止日期":"2026-12-31","更新时间":"2026-12-28","板块":"8 食品安全与质量","灯态":"黄灯","负责人":"方皓","项目名称":"Halal 认证与食安红线体系","风险与卡点":"二店喷雾柜检测待确认；IOI 店蟑螂/鼠患隐患，赖老师要求后门装闭门器/不锈钢板","record_id":"yckFaYeHl2E7cEBkLJDY7y","recordId":"yckFaYeHl2E7cEBkLJDY7y","_id":"yckFaYeHl2E7cEBkLJDY7y","id":"yckFaYeHl2E7cEBkLJDY7y"},{"下一步动作":"48 小时内完成一店红线隐患控制，重大问题 24 小时内上报，整改关闭率 100%","当前进展":"IOI 店每日打烊回馈持续提交；二店展鸡台喷雾柜整改已做初步抬高与消毒","截止日期":"2026-12-31","更新时间":"2026-12-28","板块":"8 食品安全与质量","灯态":"红灯","负责人":"方皓 / 门店管理组","项目名称":"门店食安审计与整改闭环","风险与卡点":"一店漏水与蟑螂、排水沟残渣、食品落地等红线隐患；二店鸡汤陈列保温仅 10 分钟+","record_id":"vOufmwzQaS2PtuLS0sRrQZ","recordId":"vOufmwzQaS2PtuLS0sRrQZ","_id":"vOufmwzQaS2PtuLS0sRrQZ","id":"vOufmwzQaS2PtuLS0sRrQZ"}],"groups":[{"事项":"一店外侧顾客区漏水反复、缝隙封堵与虫害（蟑螂）处理","优先级":"高","原文依据":"Outside Customer area Leaking Back…we need to closed this area, can see Cockroach；王顺成：找施工队/维修人员一起处理","所属板块":"8 食品安全与质量","提出人":"Izz / 赖老师","提出时间":"2026-12-28 07:49 / 10:14","更新时间":"2026-12-28","状态":"整改中","群名称":"IOI CM 管理组群","负责人":"王顺成","record_id":"QhCvIxbD0bnCTtJSDdUagP","recordId":"QhCvIxbD0bnCTtJSDdUagP","_id":"QhCvIxbD0bnCTtJSDdUagP","id":"QhCvIxbD0bnCTtJSDdUagP"},{"事项":"服务区地面凹凸不平，推车经过易倾倒、托盘已掉落多次","优先级":"高","原文依据":"There is also an issue with the service area flooring. The floor is uneven, and when the trolley passes over it…","所属板块":"1 马来西亚营运一店","提出人":"Izz","提出时间":"2026-12-28 13:37","更新时间":"2026-12-28","状态":"待解决","群名称":"IOI CM 管理组群","负责人":"王顺成","record_id":"5KpAGb5gzpUtjH3K1VQ4Xw","recordId":"5KpAGb5gzpUtjH3K1VQ4Xw","_id":"5KpAGb5gzpUtjH3K1VQ4Xw","id":"5KpAGb5gzpUtjH3K1VQ4Xw"},{"事项":"后门防虫装闭门器/不锈钢板，排水沟残渣与杂物源头整改","优先级":"高","原文依据":"后门一定要关上…是否装一块与工厂相同的不锈钢板；立即对此事采取行动，保持环境清洁，找出伙伴做不到的根源","所属板块":"8 食品安全与质量","提出人":"赖老师","提出时间":"2026-12-24 16:04 / 12-26 03:14","更新时间":"2026-12-28","状态":"整改中","群名称":"IOI CM 管理组群","负责人":"王顺成 / 管理组","record_id":"HIJgvC80g76S1U8EwWIZAj","recordId":"HIJgvC80g76S1U8EwWIZAj","_id":"HIJgvC80g76S1U8EwWIZAj","id":"HIJgvC80g76S1U8EwWIZAj"},{"事项":"确认 Rentokil 灭虫下次服务时间（Halal 前准备）","优先级":"中","原文依据":"can I get updated on Rentokil next service? Next week maybe Halal so need prepare","所属板块":"8 食品安全与质量","提出人":"Izz","提出时间":"2026-12-20 11:44","更新时间":"2026-12-28","状态":"待确认","群名称":"IOI CM 管理组群","负责人":"王顺成","record_id":"NQ5bfIgEpSDtoruFBSHZat","recordId":"NQ5bfIgEpSDtoruFBSHZat","_id":"NQ5bfIgEpSDtoruFBSHZat","id":"NQ5bfIgEpSDtoruFBSHZat"},{"事项":"展鸡台喷雾柜食安风险整改与方皓检测确认","优先级":"高","原文依据":"喷雾管抬高、喷雾口向下、管道水箱清洗消毒；李梦：和方浩协同让他做检测，如不通过需更换零件或停掉喷雾功能","所属板块":"8 食品安全与质量","提出人":"董雪 / 李梦","提出时间":"2026-12-19 09:27–09:39","更新时间":"2026-12-28","状态":"待确认","群名称":"马来二店筹备群","负责人":"方皓 / 李梦","record_id":"Hs2QEcm253wyGFHPeIyLNE","recordId":"Hs2QEcm253wyGFHPeIyLNE","_id":"Hs2QEcm253wyGFHPeIyLNE","id":"Hs2QEcm253wyGFHPeIyLNE"},{"事项":"免费 100 份白切鸡兑换数量与拉动营业额登记核算","优先级":"高","原文依据":"请问昨天是免费100份白切鸡，最后兑换多少？是否每张送出的鸡？有登记增加营业额多少？","所属板块":"2 新加坡及加盟","提出人":"赖老师","提出时间":"2026-12-19 03:10","更新时间":"2026-12-28","状态":"待解决","群名称":"马来二店筹备群","负责人":"王欢 / Alen","record_id":"HaJxB4hWszUlh87K3fHC7o","recordId":"HaJxB4hWszUlh87K3fHC7o","_id":"HaJxB4hWszUlh87K3fHC7o","id":"HaJxB4hWszUlh87K3fHC7o"},{"事项":"二店电路功率/插座容量设计问题复盘（防复发）","优先级":"中","原文依据":"是施工设计图有问题，还是施工队有问题？应该找出原因以防再发生；已更换更大容量插座","所属板块":"3 门店发展","提出人":"赖老师","提出时间":"2026-12-16 23:27–23:35","更新时间":"2026-12-28","状态":"整改中","群名称":"马来二店筹备群","负责人":"王健 / 钱涛","record_id":"r6LyZaKZCpQZkoQPYO9N5J","recordId":"r6LyZaKZCpQZkoQPYO9N5J","_id":"r6LyZaKZCpQZkoQPYO9N5J","id":"r6LyZaKZCpQZkoQPYO9N5J"},{"事项":"米饭夹生与水和米标准称重、定量壶落地","优先级":"中","原文依据":"@王健 速来，米饭夹生；水和米还是需要标准称重；我们准备了定量壶","所属板块":"1 马来西亚营运二店","提出人":"Alen / 云溪（李梦）","提出时间":"2026-12-16 15:10 / 22:34","更新时间":"2026-12-28","状态":"整改中","群名称":"马来二店筹备群","负责人":"王欢","record_id":"EUUoYkTxwVnRXyUCCPutQE","recordId":"EUUoYkTxwVnRXyUCCPutQE","_id":"EUUoYkTxwVnRXyUCCPutQE","id":"EUUoYkTxwVnRXyUCCPutQE"},{"事项":"二店产品差评根因排查","优先级":"高","原文依据":"@王欢 二店产品差评又来了","所属板块":"5 产品与供应链","提出人":"殷一行","提出时间":"2026-12-24 22:17","更新时间":"2026-12-28","状态":"待解决","群名称":"马来营运部","负责人":"王欢 / 李小乐","record_id":"lAWTMv5CHRJtdFrFBnguKL","recordId":"lAWTMv5CHRJtdFrFBnguKL","_id":"lAWTMv5CHRJtdFrFBnguKL","id":"lAWTMv5CHRJtdFrFBnguKL"},{"事项":"整鸡外带包材寻源：食品级、防油防漏、承重 1.7kg、版权与食安确认","优先级":"高","原文依据":"瓦能纸非食品级、是否承重1.7kg；Ziqi：建议耐热防油防渗漏食品级内袋独立包装、常温不超2小时；注意造型版权","所属板块":"4 品牌增长","提出人":"张霞 / Ziqi / 孙礼彤","提出时间":"2026-12-24 17:03–18:14","更新时间":"2026-12-28","状态":"整改中","群名称":"马来营运部","负责人":"张霞 / 方皓","record_id":"ExtIIMQvla2eBJ9snl4xJK","recordId":"ExtIIMQvla2eBJ9snl4xJK","_id":"ExtIIMQvla2eBJ9snl4xJK","id":"ExtIIMQvla2eBJ9snl4xJK"},{"事项":"IOI 一店跨年是否延长营业至凌晨 1 点","优先级":"中","原文依据":"@王顺成 麻烦确认一店要不要延长哈，你如果确定延长的话我这里通知物业","所属板块":"1 马来西亚营运一店","提出人":"阮菁卿","提出时间":"2026-12-24 10:55–10:57","更新时间":"2026-12-28","状态":"待确认","群名称":"马来营运部","负责人":"王顺成","record_id":"kPQyaZohZYEISZwhnVrM2x","recordId":"kPQyaZohZYEISZwhnVrM2x","_id":"kPQyaZohZYEISZwhnVrM2x","id":"kPQyaZohZYEISZwhnVrM2x"},{"事项":"1 月月历拉会锁时间（王顺成/王欢/吴多霞/阮菁卿/方皓/Leemyen/家美）","优先级":"高","原文依据":"大家今天需要完成拉会议锁时间，拉会需要拉我盯日程","所属板块":"6 人才与组织","提出人":"孙礼彤","提出时间":"2026-12-26 11:10","更新时间":"2026-12-28","状态":"整改中","群名称":"马来营运部","负责人":"各负责人","record_id":"RbIryoaY5Ifihkqy0nLYIw","recordId":"RbIryoaY5Ifihkqy0nLYIw","_id":"RbIryoaY5Ifihkqy0nLYIw","id":"RbIryoaY5Ifihkqy0nLYIw"},{"事项":"IOI 门店增设宝宝洗手凳评估","优先级":"低","原文依据":"ioi门店很多小孩 感觉也可以加一个宝宝洗手凳","所属板块":"1 马来西亚营运一店","提出人":"殷一行","提出时间":"2026-12-28 17:57","更新时间":"2026-12-28","状态":"待确认","群名称":"马来营运部","负责人":"王欢","record_id":"XfjNgguuZLcuGlEvhzpiQZ","recordId":"XfjNgguuZLcuGlEvhzpiQZ","_id":"XfjNgguuZLcuGlEvhzpiQZ","id":"XfjNgguuZLcuGlEvhzpiQZ"},{"事项":"12 月 30 日前提交年度总结与目标发布 PPT 资料（1 月 9 日总部）","优先级":"高","原文依据":"2026年度总结会议暨2027年目标发布会议定于2027年1月9日召开，请于12月30日前提交相关资料","所属板块":"6 人才与组织","提出人":"孙礼彤","提出时间":"2026-12-25 18:17","更新时间":"2026-12-28","状态":"待解决","群名称":"开天辟地","负责人":"各板块负责人","record_id":"Hbhdxe541g8VwswcaU4j3s","recordId":"Hbhdxe541g8VwswcaU4j3s","_id":"Hbhdxe541g8VwswcaU4j3s","id":"Hbhdxe541g8VwswcaU4j3s"},{"事项":"12 月 29 日 10:00 月度国际部重点设定会","优先级":"高","原文依据":"王欢、顺成、家美、Leemyen及菁卿12月29日早上10点请多多拉个会讨论我们如何设定每月国际部重点","所属板块":"6 人才与组织","提出人":"赖老师","提出时间":"2026-12-28 02:20","更新时间":"2026-12-28","状态":"待确认","群名称":"开天辟地","负责人":"吴多霞","record_id":"TOvJkxwJfjeK6nVzfdOP2z","recordId":"TOvJkxwJfjeK6nVzfdOP2z","_id":"TOvJkxwJfjeK6nVzfdOP2z","id":"TOvJkxwJfjeK6nVzfdOP2z"},{"事项":"12 月 31 日集团 AI 专项培训与问卷补齐","优先级":"中","原文依据":"集团AI团队将于12月31日13:00—17:00为国际部开展专项AI培训，请大家今日完成填写","所属板块":"6 人才与组织","提出人":"孙礼彤","提出时间":"2026-12-21 12:24","更新时间":"2026-12-28","状态":"整改中","群名称":"开天辟地","负责人":"全体伙伴","record_id":"ZZ8Q6vZ0aZVopUGhyeejuv","recordId":"ZZ8Q6vZ0aZVopUGhyeejuv","_id":"ZZ8Q6vZ0aZVopUGhyeejuv","id":"ZZ8Q6vZ0aZVopUGhyeejuv"},{"事项":"马来当地年会日期与上下午场人数确认（倾向 1 月 19 日）","优先级":"高","原文依据":"20号小乐哥和一行国内有拍摄；具体谁的名字得营运提包；单场40人对不？","所属板块":"6 人才与组织","提出人":"孙礼彤 / 吴多霞","提出时间":"2026-12-28 18:18–19:20","更新时间":"2026-12-28","状态":"待确认","群名称":"国际部人才&训练","负责人":"吴多霞 / 家美","record_id":"iOHgdSyu7QZ3O53UkxKhj6","recordId":"iOHgdSyu7QZ3O53UkxKhj6","_id":"iOHgdSyu7QZ3O53UkxKhj6","id":"iOHgdSyu7QZ3O53UkxKhj6"},{"事项":"12 月 31 日与赖老师线上讨论年会方案框架","优先级":"中","原文依据":"这是大的年会的想法框架，也约了您31号线上一起讨论一下，如果没问题我们就按照节奏进行推进","所属板块":"6 人才与组织","提出人":"钱小羊","提出时间":"2026-12-28 18:33","更新时间":"2026-12-28","状态":"待确认","群名称":"国际部人才&训练","负责人":"钱小羊 / 赖老师","record_id":"zZLYSPP3UZJxJVQmMVlmhd","recordId":"zZLYSPP3UZJxJVQmMVlmhd","_id":"zZLYSPP3UZJxJVQmMVlmhd","id":"zZLYSPP3UZJxJVQmMVlmhd"},{"事项":"1 月 10 日总部参观（农场/工厂）行程与航班安排","优先级":"中","原文依据":"10号带大家去看我们的总部，农场，工厂；家美：为啥要坐那么晚的班机？","所属板块":"6 人才与组织","提出人":"吴多霞 / 家美","提出时间":"2026-12-28 15:09–15:19","更新时间":"2026-12-28","状态":"待确认","群名称":"国际部人才&训练","负责人":"吴多霞","record_id":"1hBVLyHtJtI4BE9dhFuAB0","recordId":"1hBVLyHtJtI4BE9dhFuAB0","_id":"1hBVLyHtJtI4BE9dhFuAB0","id":"1hBVLyHtJtI4BE9dhFuAB0"},{"事项":"舞蹈服白裤换款、尺码调整与白鞋自备提醒","优先级":"低","原文依据":"现到的裤子有点透，明天退掉换一款；李小乐M码；大家统一穿自己的白色鞋子","所属板块":"6 人才与组织","提出人":"孙礼彤 / 李小乐","提出时间":"2026-12-27 20:32–20:44","更新时间":"2026-12-28","状态":"整改中","群名称":"国际事业部年会表演节目沟通群","负责人":"孙礼彤 / 吴多霞","record_id":"5uxmkCT0JZb84Dc1cEoluS","recordId":"5uxmkCT0JZb84Dc1cEoluS","_id":"5uxmkCT0JZb84Dc1cEoluS","id":"5uxmkCT0JZb84Dc1cEoluS"},{"事项":"12 月 30 日与珍宝团队沟通厨房平面图纸；签约前不外发设计图","优先级":"高","原文依据":"截止今晚的厨房平面图纸，请查收，用于30日我们双方团队沟通使用；在和甲方租赁合同签订之前，暂先不要给到对方我们的设计相关图纸","所属板块":"2 新加坡及加盟","提出人":"朱鲁阳","提出时间":"2026-12-27 23:05","更新时间":"2026-12-28","状态":"待确认","群名称":"Lausanjee X JUMBO (JLXJ)","负责人":"朱鲁阳","record_id":"Fxwnqp7KAfuev7pJp2NE1h","recordId":"Fxwnqp7KAfuev7pJp2NE1h","_id":"Fxwnqp7KAfuev7pJp2NE1h","id":"Fxwnqp7KAfuev7pJp2NE1h"},{"事项":"1 月固定会议排期与牵头人确认（3 号/16 号、每周一营业额会、市场每周 1h、方皓每两周 1h）","优先级":"高","原文依据":"每月三日店老板/部门主管设定目标及考核上月目标、每月16日追踪目标；26号三个小时审核店老板、部门主管当月班表","所属板块":"6 人才与组织","提出人":"孙礼彤 / 赖老师","提出时间":"2026-12-24 13:21–13:26","更新时间":"2026-12-28","状态":"待确认","群名称":"赖老师","负责人":"孙礼彤","record_id":"tu4XNvO8k3UHiNdeCu1DJx","recordId":"tu4XNvO8k3UHiNdeCu1DJx","_id":"tu4XNvO8k3UHiNdeCu1DJx","id":"tu4XNvO8k3UHiNdeCu1DJx"},{"事项":"1 月 19–21 会议+联欢会、22–24 马来团建方案与预算确认","优先级":"中","原文依据":"预算留给赖老师，时间上再往后推一推，赖老师需要你协助组织的时候你协助；马来那边赖老师是否还要请大家吃年饭","所属板块":"6 人才与组织","提出人":"孙礼彤 / 董雪","提出时间":"2026-12-23 00:22 / 12-24 22:44","更新时间":"2026-12-28","状态":"待确认","群名称":"赖老师","负责人":"孙礼彤 / 吴多霞","record_id":"hizs5KMGKJ6mTFTEvJdHHA","recordId":"hizs5KMGKJ6mTFTEvJdHHA","_id":"hizs5KMGKJ6mTFTEvJdHHA","id":"hizs5KMGKJ6mTFTEvJdHHA"},{"事项":"二店口水罩固定方式及上方玻璃拆除方案确认（玻璃距台面 820mm，高度不超 7cm）","优先级":"中","原文依据":"钱涛：这种可以做，需要固定在设备上，同时现有口水罩玻璃拆除，因为玻璃距离台面有820mm；张洋：建议现有口水罩拆除；钱涛：这个口水罩可以满足物业的要求，同时拆除上方玻璃，整体空间感会更加通透；Alen：@殷一行 高度不超过7cm就可以","所属板块":"3 门店发展","提出人":"钱涛 / 张洋","提出时间":"2026-12-29 13:34–13:49","更新时间":"2026-12-30","状态":"待确认","群名称":"马来二店筹备群","负责人":"钱涛 / 张洋 / 李梦","record_id":"9s37o5LFFTWvXViWV7YDp6","recordId":"9s37o5LFFTWvXViWV7YDp6","_id":"9s37o5LFFTWvXViWV7YDp6","id":"9s37o5LFFTWvXViWV7YDp6"},{"事项":"宝宝餐具规格与数量配发：只要勺子和碗（1 和 3），一店 20 套、二店 40 套","优先级":"中","原文依据":"Alen：@李小乐 宝宝餐具，一店要20套，二店40套，谢谢；李小乐：@王欢 @王顺成 只要勺子和碗；盘子不用了吧？Alen：1和3；李小乐：好","所属板块":"5 产品与供应链","提出人":"Alen / 李小乐","提出时间":"2026-12-29 13:57 / 17:19–17:21","更新时间":"2026-12-30","状态":"待解决","群名称":"马来二店筹备群","负责人":"李小乐","record_id":"yf4HQWbGmrJa7Uk2Z3dU7K","recordId":"yf4HQWbGmrJa7Uk2Z3dU7K","_id":"yf4HQWbGmrJa7Uk2Z3dU7K","id":"yf4HQWbGmrJa7Uk2Z3dU7K"},{"事项":"频繁出差伙伴住宿优先 IOI 宿舍（空床铺复用）与后续续租/新租评估","优先级":"低","原文依据":"董雪：小乐 张霞你们常去的同事，都住在IOI宿舍，打车费比酒店便宜一些；丹尼杨：我们经常去的伙伴，住宿优先宿舍，然后再是酒店；IOI有两个完整的空床铺，三月到期，后面到期可以考虑续租或者新租赁宿舍","所属板块":"综合","提出人":"董雪 / 丹尼杨","提出时间":"2026-12-29 17:58–18:24","更新时间":"2026-12-30","状态":"待确认","群名称":"开天辟地","负责人":"丹尼杨 / 阮菁卿 / QUAH KAR MEI","record_id":"unfj3yhUQFahkRse835P0T","recordId":"unfj3yhUQFahkRse835P0T","_id":"unfj3yhUQFahkRse835P0T","id":"unfj3yhUQFahkRse835P0T"},{"事项":"大米供应异常：NSK 应急采购（核查生产日期/光泽/碎米）并排查 YM 情况、当日给营运解决方案","优先级":"高","原文依据":"李小乐：@王顺成 @王欢 大米先在NSK采购，注意看生产日期、光泽、碎米程度。先应急。@张霞 我们排查一下YM什么情况，今天需要给到营运解决方案；@王欢 你关注这个采购时间和频率","所属板块":"5 产品与供应链","提出人":"李小乐","提出时间":"2026-12-29 13:51 / 13:55","更新时间":"2026-12-30","状态":"待解决","群名称":"马来营运部","负责人":"张霞 / 王顺成 / 王欢","record_id":"J5DSjvJcB39QYmmppPPthP","recordId":"J5DSjvJcB39QYmmppPPthP","_id":"J5DSjvJcB39QYmmppPPthP","id":"J5DSjvJcB39QYmmppPPthP"},{"事项":"12 月 VOC 预计整改完成时间与下月顾客满意提升目标填报（一店/二店）","优先级":"高","原文依据":"殷一行：[文件] LAUSANJEE_12月VOC_两页精简版.docx；预计整改完成时间及下月顾客满意提升目标需于今日填写完成@王欢 @王顺成","所属板块":"4 品牌增长","提出人":"殷一行","提出时间":"2026-12-29 14:10–14:13","更新时间":"2026-12-30","状态":"待解决","群名称":"马来营运部","负责人":"王顺成 / 王欢","record_id":"IfmUKoKMRyRPIwU12fbLBe","recordId":"IfmUKoKMRyRPIwU12fbLBe","_id":"IfmUKoKMRyRPIwU12fbLBe","id":"IfmUKoKMRyRPIwU12fbLBe"},{"事项":"二店服务态度差评整改","优先级":"高","原文依据":"殷一行：[图片消息]；二店服务态度差评","所属板块":"1 马来西亚营运二店","提出人":"殷一行","提出时间":"2026-12-29 14:24","更新时间":"2026-12-30","状态":"待解决","群名称":"马来营运部","负责人":"王欢","record_id":"sZ1KEWD2IECpGQklXrzFhJ","recordId":"sZ1KEWD2IECpGQklXrzFhJ","_id":"sZ1KEWD2IECpGQklXrzFhJ","id":"sZ1KEWD2IECpGQklXrzFhJ"},{"事项":"禁止携带宠物标识文案确认（是否与其他店一致、措辞是否生硬）","优先级":"中","原文依据":"殷一行：禁止携带宠物标识下周会配送到两个门店；董雪：这个其他店也是这个表述吗？会不会比较生硬？殷一行：市面上普遍是NO PETS或NO PETS ALLOWED，可加（长得可爱也不行哦）；董雪：如果其他家也这样我们也可以","所属板块":"4 品牌增长","提出人":"董雪","提出时间":"2026-12-29 14:33–14:48","更新时间":"2026-12-30","状态":"待确认","群名称":"马来营运部","负责人":"殷一行","record_id":"JOn6lvIfVLbahMcpW41e82","recordId":"JOn6lvIfVLbahMcpW41e82","_id":"JOn6lvIfVLbahMcpW41e82","id":"JOn6lvIfVLbahMcpW41e82"},{"事项":"新增「谢绝外带食物及饮料」三语海报（配合 Halal 认证）","优先级":"高","原文依据":"Haini：can we have anothet poster for no outside food/ drinks allowed as well soon. As we are going to get the halal certification soon. Example wording: NO OUTSIDE FOOD & DRINKS / MAKANAN & MINUMAN DARI LUAR TIDAK DIBENARKAN / 谢绝外带食物及饮料","所属板块":"8 食品安全与质量","提出人":"Haini","提出时间":"2026-12-29 14:44","更新时间":"2026-12-30","状态":"待解决","群名称":"马来营运部","负责人":"殷一行","record_id":"Eu8GzCx4Fw0BlKSdNQ9K68","recordId":"Eu8GzCx4Fw0BlKSdNQ9K68","_id":"Eu8GzCx4Fw0BlKSdNQ9K68","id":"Eu8GzCx4Fw0BlKSdNQ9K68"},{"事项":"赖老师已登录 WorkBuddy 但老品工艺拍板平台无信息，需排查账号/权限或内容同步","优先级":"中","原文依据":"孙礼彤：赖老师好，不知道您能不能打开这个链接，如果没有打开，我去联系集团的人员给您开通一下WorkBuddy的账号；赖老师：我已经登陆上，但上面没有任何信息。谢谢。","所属板块":"综合","提出人":"赖老师","提出时间":"2026-12-30 08:44","更新时间":"2026-12-30","状态":"待解决","群名称":"赖老师","负责人":"孙礼彤","record_id":"dEHvoGJ3ssxBIouWhKEr9h","recordId":"dEHvoGJ3ssxBIouWhKEr9h","_id":"dEHvoGJ3ssxBIouWhKEr9h","id":"dEHvoGJ3ssxBIouWhKEr9h"},{"事项":"马来年会场地预订（Bukit Jalil Golf Club & Resort，40 人约 5478 马币，需 12 月内锁定避免 1 月涨价）","优先级":"高","原文依据":"孙礼彤：1月会涨价 需要在12月完成预订；地点：Bukit Jalil Golf Club & Resort，每人RM120 + 6%SST，租借projector一天RM390，按照四十人计算总价5478马币；Duo duo：好 明天上午跟赖老师过会沟通 时间就能确定了","所属板块":"6 人才与组织","提出人":"孙礼彤","提出时间":"2026-12-30 15:55–16:19","更新时间":"2026-12-31","状态":"整改中","群名称":"国际部人才&训练","负责人":"吴多霞 / 孙礼彤","record_id":"ZxWLxpCUbXoUgNsIxvqIGL","recordId":"ZxWLxpCUbXoUgNsIxvqIGL","_id":"ZxWLxpCUbXoUgNsIxvqIGL","id":"ZxWLxpCUbXoUgNsIxvqIGL"},{"事项":"马来年会分两场形式下午宴/晚宴安排与用餐地点确认（场地不含晚餐、使用时长 9:00-18:00）","优先级":"中","原文依据":"孙礼彤：这个场地不包含晚餐哦、场地当日使用时长9:00-18:00；钱小羊：如果分成两场门店不做闭店，上午场员工得回去上班，晚宴就变成上午场是午宴、下午场是晚宴；办晚宴还需要再单独找地点；孙礼彤：你们明天过会的时候刚好确认下采用哪种形式；赖老师：我建议午宴或晚宴就在会场附近举行便可以","所属板块":"6 人才与组织","提出人":"钱小羊 / 赖老师","提出时间":"2026-12-30 17:17–17:39 / 12-31 07:49","更新时间":"2026-12-31","状态":"待解决","群名称":"国际部人才&训练","负责人":"钱小羊 / 赖老师 / 吴多霞","record_id":"jeRvs86HpPxQ6ht9I1ltZu","recordId":"jeRvs86HpPxQ6ht9I1ltZu","_id":"jeRvs86HpPxQ6ht9I1ltZu","id":"jeRvs86HpPxQ6ht9I1ltZu"},{"事项":"IOI 一店 12 月 VOC 差评以《月度门店差评复盘会》形式整改（2027/1/4）","优先级":"高","原文依据":"王顺成：@殷一行 针对ioi city mall 2026年12月份voc顾客之声下的汇报内容关于差评整改的回馈，将于2027/1/4日，以《月度门店差评复盘会》的形式进行整改，分析每条差评形成原因以及下次避免方式，进行有效的动作总结","所属板块":"1 马来西亚营运一店","提出人":"王顺成","提出时间":"2026-12-30 19:47:57","更新时间":"2026-12-31","状态":"待解决","群名称":"马来营运部","负责人":"王顺成","record_id":"S22r3HTG0aj8lgzYF6EKbU","recordId":"S22r3HTG0aj8lgzYF6EKbU","_id":"S22r3HTG0aj8lgzYF6EKbU","id":"S22r3HTG0aj8lgzYF6EKbU"},{"事项":"跟进赖老师虚拟签署 Halal Policy 海报、祈祷津贴备忘录及 HAS 手册第 5 页","优先级":"高","原文依据":"Haini：i need your help to follow up with Mr Tim Lai regarding my request of his virtual sign for Halal Policy poster, memo for prayer allowance and HAS manual (page 5 only).","所属板块":"8 食品安全与质量","提出人":"Haini（孙礼彤转发）","提出时间":"2026-12-30 12:20:02","更新时间":"2026-12-31","状态":"待解决","群名称":"赖老师","负责人":"赖老师 / 孙礼彤","record_id":"Cgb9zLLNVuMT61N4u9SB0e","recordId":"Cgb9zLLNVuMT61N4u9SB0e","_id":"Cgb9zLLNVuMT61N4u9SB0e","id":"Cgb9zLLNVuMT61N4u9SB0e"},{"事项":"开天辟地群每日9点自动待办总结授权异常，需修复授权通道并补汇总近两天待办","优先级":"高","原文依据":"董雪：@王安宇 总结下群里面最近两天的待办项，并且以后每天早上9点自动总结待办项。王安宇：读取群消息时授权环节没有通过，12月30日到31日的消息一条都没读到，所以没法梳理待办…每天早9点的定时总结已经设好，首次在2027年1月1日09:00执行。如果那时授权还没恢复，这次推送同样会读不到消息，需要先解决授权问题…建议联系组织管理员检查一下授权通道","所属板块":"综合","提出人":"董雪 / 王安宇","提出时间":"2026-12-31 15:38:40–15:38:58","更新时间":"2026-12-31","状态":"待解决","群名称":"开天辟地","负责人":"孙礼彤 / 组织管理员","record_id":"1g6IC8sErTSufWVxFSrqHH","recordId":"1g6IC8sErTSufWVxFSrqHH","_id":"1g6IC8sErTSufWVxFSrqHH","id":"1g6IC8sErTSufWVxFSrqHH"},{"事项":"1 月 3 日拉会与各项负责人对齐年会协助事项及建设性建议","优先级":"高","原文依据":"大家新年好！感谢多多的统筹，以上是多多的安排，我们这次大会的目标也非常明确，重点表达团体合作及愉快的体分下到多多提到的年会目标，请多多1月3号拉一个会议与各项负责人了解更清楚他们要协助的事及一些建设性的建议。谢谢。","所属板块":"6 人才与组织","提出人":"赖老师","提出时间":"2027-01-01 08:11:40","更新时间":"2027-01-01","状态":"待解决","群名称":"国际部人才&训练","负责人":"吴多霞","record_id":"KCILT2BPYpNzSaA36QA5N8","recordId":"KCILT2BPYpNzSaA36QA5N8","_id":"KCILT2BPYpNzSaA36QA5N8","id":"KCILT2BPYpNzSaA36QA5N8"},{"事项":"张磊 90 天停留期仅剩 7 天（1/13 离境），须确认其签证是否办理及后续安排","优先级":"高","原文依据":"@QUAH KAR MEI @钱小羊 家美姐，小羊，麻烦明天白天看到回复下这个信息。张磊13号离境，他在马来西亚90天只剩7天了，他的签证会办吗。他是10.12号首次入境马来西亚","所属板块":"6 人才与组织","提出人":"Duo duo","提出时间":"2027-01-01 23:46:25","更新时间":"2027-01-02","状态":"待确认","群名称":"国际部人才&训练","负责人":"QUAH KAR MEI（家美）/ 钱小羊","record_id":"az21gDpfEXtW1yFcK6ATAk","recordId":"az21gDpfEXtW1yFcK6ATAk","_id":"az21gDpfEXtW1yFcK6ATAk","id":"az21gDpfEXtW1yFcK6ATAk"},{"事项":"管理组全体 1 月 3 日前完成《老乡鸡训练之道&新四大模块解读》阅读（钉钉推送，当地管理组另发英文版）","优先级":"中","原文依据":"大家元旦快乐 | 所有管理组钉钉有推送：老乡鸡训练之道&新四大模块解读 | 当地管理组图送英文版本 | 请大家在3号前完成阅读","所属板块":"6 人才与组织","提出人":"Duo duo","提出时间":"2027-01-01 16:49:03","更新时间":"2027-01-02","状态":"待解决","群名称":"IOI CM 管理组群","负责人":"Duo duo / 管理组各成员","record_id":"DcyXNx2gb12of5g3YgU2sH","recordId":"DcyXNx2gb12of5g3YgU2sH","_id":"DcyXNx2gb12of5g3YgU2sH","id":"DcyXNx2gb12of5g3YgU2sH"},{"事项":"按赖老师单独沟通内容修改材料并于 1 月 2 日 19:00 前反馈 Duo duo","优先级":"高","原文依据":"@阮菁卿 @张霞 @殷一行 麻烦几位按照赖老师单独沟通的内容，今晚19:00前修改发给我下。谢谢","所属板块":"综合","提出人":"Duo duo","提出时间":"2027-01-02 13:27:16","更新时间":"2027-01-02","状态":"待解决","群名称":"马来营运部","负责人":"阮菁卿 / 张霞 / 殷一行","record_id":"JMACnbhgHhFFDUPbacX7Gx","recordId":"JMACnbhgHhFFDUPbacX7Gx","_id":"JMACnbhgHhFFDUPbacX7Gx","id":"JMACnbhgHhFFDUPbacX7Gx"}],"mytodos":[{"事项":"12/31 集团 AI 专项培训（13:00–17:00）参训与 AI 培训问卷补齐","优先级":"中","备注":"集团 AI 团队为国际部开展专项 AI 培训（13:00–17:00）；AI 问卷已收集，未填写伙伴需补齐；结合钉钉 AI 培训与工作、月历 AI 化看板推进","截止日期":"2026-12-31","更新时间":"2026-12-29","来源":"开天辟地群 / 孙礼彤个人待办","状态":"待执行","record_id":"QR9R8pUsodmoE45ciEwpQ4","recordId":"QR9R8pUsodmoE45ciEwpQ4","_id":"QR9R8pUsodmoE45ciEwpQ4","id":"QR9R8pUsodmoE45ciEwpQ4"},{"事项":"预约雪总会议","优先级":"中","备注":"","截止日期":"2027-01-02","更新时间":"2027-01-01","来源":"孙礼彤个人待办","状态":"待执行","record_id":"ERzFXtmBrM1GHVR7cWyLaI","recordId":"ERzFXtmBrM1GHVR7cWyLaI","_id":"ERzFXtmBrM1GHVR7cWyLaI","id":"ERzFXtmBrM1GHVR7cWyLaI"},{"事项":"马来二店开业出差报销","优先级":"中","备注":"","截止日期":"2027-01-02","更新时间":"2027-01-01","来源":"孙礼彤个人待办","状态":"待执行","record_id":"12GUMLMquUGghvyUkUT13F","recordId":"12GUMLMquUGghvyUkUT13F","_id":"12GUMLMquUGghvyUkUT13F","id":"12GUMLMquUGghvyUkUT13F"},{"事项":"长白山报销","优先级":"中","备注":"","截止日期":"2027-01-02","更新时间":"2027-01-01","来源":"孙礼彤个人待办","状态":"待执行","record_id":"kFny6EYMTODNl9afExFG18","recordId":"kFny6EYMTODNl9afExFG18","_id":"kFny6EYMTODNl9afExFG18","id":"kFny6EYMTODNl9afExFG18"},{"事项":"明确5号会议需要怎么开","优先级":"中","备注":"","截止日期":"","更新时间":"2027-01-01","来源":"孙礼彤个人待办","状态":"待执行","record_id":"WQaRnrqTArG94E2qJN4qNd","recordId":"WQaRnrqTArG94E2qJN4qNd","_id":"WQaRnrqTArG94E2qJN4qNd","id":"WQaRnrqTArG94E2qJN4qNd"}]};
@@ -1048,6 +1163,166 @@ function ownerRank(n){var i=OWNER_ORDER.indexOf(n);return i<0?99:i;}
   })();
   loadAll();
 })();
-</script>
+/* XS_CALENDAR_JS_BEGIN */
+(function(){
+  var DB='https://xuesong-calendar-2027-default-rtdb.firebaseio.com/meetings.json';
+  var BASE={"m01":{"d":"2027-01-05","s":"14:00","e":"16:30","name":"经营复盘会","cat":"fix","who":"—","dual":false},"m02":{"d":"2027-01-05","s":"16:30","e":"17:00","name":"当月重点追踪内容确认+各板块27目标&26复盘资料审核","cat":"book","who":"孙礼彤","dual":false},"m03":{"d":"2027-01-08","s":"","e":"","name":"集团年会","cat":"fix","who":"—","dual":false},"m04":{"d":"2027-01-09","s":"","e":"","name":"国际事业部2026年复盘会暨2027年目标发布会","cat":"fix","who":"—","dual":false},"m05":{"d":"2027-01-10","s":"时段待定","e":"","name":"品牌分享会","cat":"fix","who":"—","dual":false},"m06":{"d":"2027-01-13","s":"13:00","e":"14:00","name":"开斋节与春节2份方案评审（1/20前定稿）","cat":"book","who":"品牌市场","dual":true},"m07":{"d":"2027-01-15","s":"时段待定","e":"","name":"国际部全员个人行动计划的发布（初版）","cat":"fix","who":"—","dual":false},"m08":{"d":"2027-01-18","s":"13:00","e":"17:00","name":"支援管理团队人员面试（店长及管理组）","cat":"book","who":"朱鲁阳","dual":false},"m09":{"d":"2027-01-20","s":"时段待定","e":"","name":"国际部全员个人行动计划的发布（终版）","cat":"fix","who":"—","dual":false},"m10":{"d":"2027-01-25","s":"14:00","e":"15:00","name":"下月重点工作事项审核会议，输出《国际部月度重点一页纸》初版","cat":"fix","who":"—","dual":false},"m11":{"d":"2027-01-27","s":"09:00","e":"10:30","name":"1月项目里程碑验收会（PM周会）","cat":"book","who":"朱鲁阳","dual":false},"m12":{"d":"2027-01-27","s":"13:00","e":"14:00","name":"2027年马来行动计划1份评审（1/30过审）","cat":"book","who":"品牌市场","dual":true},"m13":{"d":"2027-01-27","s":"14:00","e":"14:30","name":"国际部策略发布会内容审核","cat":"book","who":"孙礼彤","dual":false},"m14":{"d":"2027-01-29","s":"09:00","e":"12:00","name":"新加坡全菜单定价","cat":"book","who":"李小乐","dual":false},"m15":{"d":"2027-01-29","s":"13:00","e":"15:00","name":"国际部目标发布会","cat":"fix","who":"—","dual":false}};
+  var WEEKS=[
+    ["2026-12-28","2026-12-29","2026-12-30","2026-12-31","2027-01-01","2027-01-02","2027-01-03"],
+    ["2027-01-04","2027-01-05","2027-01-06","2027-01-07","2027-01-08","2027-01-09","2027-01-10"],
+    ["2027-01-11","2027-01-12","2027-01-13","2027-01-14","2027-01-15","2027-01-16","2027-01-17"],
+    ["2027-01-18","2027-01-19","2027-01-20","2027-01-21","2027-01-22","2027-01-23","2027-01-24"],
+    ["2027-01-25","2027-01-26","2027-01-27","2027-01-28","2027-01-29","2027-01-30","2027-01-31"]
+  ];
+  var WD=["周一","周二","周三","周四","周五","周六","周日"];
+  var MEETINGS=Object.keys(BASE).map(function(k){var v=BASE[k];v._id=k;return v;});
+  var CLOUD_READY=false,LAST_SIG='',CURDAY='',EDITID='',PENDING_DEL='';
+  function $(id){return document.getElementById(id);}
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  function dayLabel(iso){var p=iso.split('-');return (+p[1])+'月'+(+p[2])+'日';}
+  function dispWho(m){return (m.who==='品牌市场')?'殷一行':((m.who==='—'||!m.who)?'':m.who);}
+  function timeStr(m){if(!m.s)return '';return (m.s==='时段待定')?'时段待定':(m.s+(m.e?('–'+m.e):''));}
+  function sortM(){MEETINGS.sort(function(a,b){if(a.d!==b.d)return a.d<b.d?-1:1;var ka=(a.s===''||a.s==='时段待定')?0:1,kb=(b.s===''||b.s==='时段待定')?0:1;if(ka!==kb)return ka-kb;return String(a.s||'')<String(b.s||'')?-1:(String(a.s||'')>String(b.s||'')?1:0);});}
+  function byDate(iso){return MEETINGS.filter(function(m){return m.d===iso;});}
+  function renderCalendar(){
+    var h='<div class="xs-wd">'+WD.map(function(w,i){return '<div class="'+(i>=5?'we':'')+'">'+w+'</div>';}).join('')+'</div>';
+    WEEKS.forEach(function(week,wi){
+      h+='<div class="xs-week">';
+      week.forEach(function(iso,ci){
+        var evs=byDate(iso),out=iso<'2027-01-01'||iso>'2027-01-31',cls=['xs-cell'];
+        if(out)cls.push('out');
+        else{
+          cls.push('editable');
+          if(ci>=5&&evs.length>0)cls.push('sunfixed');
+          else if(ci>=5)cls.push('weekend');
+          else if(evs.some(function(m){return m.cat==='book';}))cls.push('book');
+          else if(evs.some(function(m){return m.cat==='sug';}))cls.push('sug');
+          else if(evs.some(function(m){return m.cat==='fix';}))cls.push('fixed');
+        }
+        var body='<div class="d"><span>'+dayLabel(iso)+'</span><span>'+WD[ci]+'</span></div>';
+        evs.forEach(function(m){
+          var head=[timeStr(m),dispWho(m)].filter(Boolean).map(esc).join(' ');
+          var topic=esc(m.name)+(m.dual?'【雪总＋赖老师】':'');
+          body+='<div class="xs-ev '+esc(m.cat||'fix')+'"><span class="t">'+(head?('<span class="hd">'+head+'</span><br>'+topic):topic)+'</span></div>';
+        });
+        h+='<div class="'+cls.join(' ')+'"'+(out?'':' data-xs-iso="'+iso+'"')+'>'+body+'</div>';
+      });
+      h+='</div>';
+    });
+    $('xs-cal').innerHTML=h;
+  }
+  function renderKpis(){
+    var total=MEETINGS.length,fix=MEETINGS.filter(function(m){return m.cat==='fix';}).length,book=MEETINGS.filter(function(m){return m.cat==='book';}).length,days=[];
+    MEETINGS.forEach(function(m){if(days.indexOf(m.d)<0)days.push(m.d);});
+    days.sort();
+    $('xs-kpi-total').textContent=String(total);
+    $('xs-kpi-total-lab').textContent='会议总场次（'+fix+' 场固定 + '+book+' 场预约）';
+    $('xs-kpi-days').textContent=String(days.length);
+    $('xs-kpi-days-lab').textContent='会议日（'+days.map(function(d){var p=d.split('-');return (+p[1])+'/'+(+p[2]);}).join('、')+'）';
+  }
+  function apply(){sortM();renderCalendar();renderKpis();}
+  function setSync(t,ok){var s=$('xs-sync');if(s){s.textContent=t;s.style.color=ok?'#3EBE92':'#E25B6B';}}
+  function loadCloud(silent){
+    return fetch(DB,{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json();}).then(function(o){
+      CLOUD_READY=true;
+      MEETINGS=Object.keys(o||{}).map(function(k){var v=(o[k]&&typeof o[k]==='object')?o[k]:{};v._id=k;return v;}).filter(function(x){return x.d&&x.name;});
+      var sig=JSON.stringify(MEETINGS.map(function(m){return [m._id,m.d,m.s,m.e,m.name,m.cat,m.who,m.dual,m.note];}));
+      if(sig!==LAST_SIG){LAST_SIG=sig;apply();}
+      setSync('云端已同步',true);
+    }).catch(function(err){if(!silent)setSync('云端读取失败，显示初始排期',false);});
+  }
+  function writeCloud(rec,id){
+    var url=id?DB.replace('/meetings.json','/meetings/'+encodeURIComponent(id)+'.json'):DB;
+    return fetch(url,{method:id?'PUT':'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(rec)}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json();});
+  }
+  function delCloud(id){return fetch(DB.replace('/meetings.json','/meetings/'+encodeURIComponent(id)+'.json'),{method:'DELETE'}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);});}
+  function msg(t,type){var e=$('xs-fmsg');e.textContent=t||'';e.className='xs-msg'+(type?' '+type:'');}
+  function parseTime(raw){
+    var s=String(raw||'').trim();
+    if(!s)return {s:'',e:''};
+    if(s==='时段待定')return {s:'时段待定',e:''};
+    var m=s.match(/^(\d{1,2}:\d{2})\s*[-–—~至]\s*(\d{1,2}:\d{2})$/);
+    return m?{s:m[1].padStart(5,'0'),e:m[2].padStart(5,'0')}:null;
+  }
+  function openModal(iso){
+    CURDAY=iso;EDITID='';PENDING_DEL='';
+    $('xs-mtitle').textContent='编辑日程 · '+dayLabel(iso);
+    $('xs-delBtn').style.display='none';
+    $('xs-saveBtn').textContent='新增会议';
+    $('xs-fTime').value='';$('xs-fWho').value='';$('xs-fName').value='';$('xs-fCat').value='book';
+    $('xs-fDual').checked=false;$('xs-fNote').value='';
+    msg('');renderItems();$('xs-mask').classList.add('show');
+    setTimeout(function(){try{$('xs-fName').focus();}catch(e){}},50);
+  }
+  function closeModal(){$('xs-mask').classList.remove('show');PENDING_DEL='';}
+  function renderItems(){
+    var list=byDate(CURDAY),h='<div class="xs-sec">当日会议（'+list.length+' 场）</div>';
+    if(!list.length)h+='<div style="font-size:11px;color:#8C8BA6;margin-bottom:10px">当日暂无会议，可在下方新增。</div>';
+    list.forEach(function(m){
+      var head=[timeStr(m),dispWho(m)].filter(Boolean).join(' ');
+      h+='<div class="xs-item"><div><div class="meta">'+(head?esc(head):'未填时段')+' · '+(m.cat==='fix'?'固定会议':'预约会议')+'</div>'+
+         '<div class="ttl">'+esc(m.name)+(m.dual?'【雪总＋赖老师】':'')+'</div>'+
+         (m.note?'<div class="meta" style="margin-top:3px">'+esc(m.note)+'</div>':'')+'</div>'+
+         '<div class="acts"><button class="xs-mini" data-xs-edit="'+esc(m._id||'')+'">编辑</button>'+
+         '<button class="xs-mini danger" data-xs-del="'+esc(m._id||'')+'">'+(PENDING_DEL===m._id?'确认删除？':'删除')+'</button></div></div>';
+    });
+    $('xs-items').innerHTML=h;
+  }
+  function fillForm(m){
+    EDITID=m._id||'';PENDING_DEL='';
+    $('xs-fTime').value=timeStr(m);
+    $('xs-fWho').value=(m.who==='—'||!m.who)?'':m.who;
+    $('xs-fName').value=m.name||'';
+    $('xs-fCat').value=(m.cat==='fix')?'fix':'book';
+    $('xs-fDual').checked=!!m.dual;$('xs-fNote').value=m.note||'';
+    $('xs-delBtn').style.display=EDITID?'inline-block':'none';
+    $('xs-saveBtn').textContent='保存修改';msg('');
+    try{$('xs-fName').scrollIntoView({block:'nearest'});}catch(e){}
+  }
+  function submitForm(){
+    var name=String($('xs-fName').value||'').trim();
+    if(!name)return msg('请填写会议主题','err');
+    var t=parseTime($('xs-fTime').value);
+    if(!t)return msg('时间格式：14:00–16:30、时段待定，或留空（整天）','err');
+    var cat=$('xs-fCat').value,who=String($('xs-fWho').value||'').trim()||'—';
+    var rec={d:CURDAY,s:t.s,e:t.e,dur:(t.e?'':(t.s?'待定':'')),name:name,cat:cat,tag:(cat==='fix'?'固定会议':'预约会议'),src:(EDITID?'网页编辑':'网页新增'),who:who,note:String($('xs-fNote').value||'').trim(),dual:$('xs-fDual').checked};
+    var btn=$('xs-saveBtn');btn.disabled=true;msg('正在保存到云端…');
+    writeCloud(rec,EDITID).then(function(){
+      btn.disabled=false;msg('已保存到云端','ok');
+      EDITID='';PENDING_DEL='';$('xs-delBtn').style.display='none';$('xs-saveBtn').textContent='新增会议';
+      $('xs-fTime').value='';$('xs-fWho').value='';$('xs-fName').value='';$('xs-fDual').checked=false;$('xs-fNote').value='';
+      return loadCloud(true);
+    }).then(function(){renderItems();}).catch(function(err){btn.disabled=false;msg('保存失败：'+err.message+'（未写入云端，请重试）','err');});
+  }
+  function doDel(id){
+    if(!id)return;
+    if(PENDING_DEL!==id){PENDING_DEL=id;renderItems();msg('请再点一次「确认删除？」；删除后云端立即生效，不可恢复。','err');return;}
+    PENDING_DEL='';msg('正在删除…');
+    delCloud(id).then(function(){
+      if(EDITID===id){EDITID='';$('xs-delBtn').style.display='none';$('xs-saveBtn').textContent='新增会议';}
+      msg('已删除','ok');return loadCloud(true);
+    }).then(function(){renderItems();}).catch(function(err){msg('删除失败：'+err.message,'err');});
+  }
+  function init(){
+    if(!$('xs-cal'))return;
+    $('xs-cal').addEventListener('click',function(e){var c=e.target.closest('[data-xs-iso]');if(c)openModal(c.getAttribute('data-xs-iso'));});
+    $('xs-items').addEventListener('click',function(e){
+      var b=e.target;if(b.tagName!=='BUTTON')return;
+      var id=b.getAttribute('data-xs-edit');
+      if(id){var m=MEETINGS.filter(function(x){return x._id===id;})[0];if(m)fillForm(m);return;}
+      var did=b.getAttribute('data-xs-del');if(did)doDel(did);
+    });
+    $('xs-saveBtn').onclick=submitForm;
+    $('xs-delBtn').onclick=function(){doDel(EDITID);$('xs-delBtn').textContent='删除当前编辑';};
+    $('xs-cancelBtn').onclick=closeModal;
+    $('xs-xBtn').onclick=closeModal;
+    $('xs-mask').onclick=function(e){if(e.target===$('xs-mask'))closeModal();};
+    document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+    apply();loadCloud(false);
+    setInterval(function(){loadCloud(true);},4000);
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
+/* XS_CALENDAR_JS_END */</script>
 </body>
 </html>
